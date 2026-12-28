@@ -2,7 +2,7 @@
 - 學號：11515223
 - 姓名：張博詠
 - 信箱：a0972427618@gmail.com
-- 簡報連結：
+- 簡報連結：C:\Users\a0966\Downloads\BAIKA_COFFEE ppt.pptx
 
 ## 內容規範
 1. 書面報告繳交至 GitHub Repo /WebSpec_學號/reports/report2.md
